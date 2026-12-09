@@ -1,6 +1,6 @@
 # FarsiRouter MCP server
 
-A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [FarsiRouter](https://farsirouter.ir), a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Iranian Toman.
+A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [FarsiRouter](https://farsirouter.ir), a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Toman.
 
 Connect it to an AI tool and the assistant can find the exact model id, read the live price in USD and Toman, work out what a workload costs, and pull setup guides from the FarsiRouter docs.
 
