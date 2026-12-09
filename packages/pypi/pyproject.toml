@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "farsirouter-mcp"
+version = "1.0.0"
+description = "Live AI model prices, model search, cost estimates and docs for FarsiRouter. Stdio bridge to the hosted MCP server at farsirouter.ir/mcp."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "FarsiRouter" }]
+keywords = ["mcp", "mcp-server", "model-context-protocol", "farsirouter", "llm", "llm-pricing", "ai-gateway", "openai-compatible", "anthropic", "persian", "farsi"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://farsirouter.ir"
+Documentation = "https://farsirouter.ir/docs/integrations/mcp"
+Source = "https://github.com/farsirouter-ai/farsirouter-mcp"
+Issues = "https://github.com/farsirouter-ai/farsirouter-mcp/issues"
+
+[project.scripts]
+farsirouter-mcp = "farsirouter_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/farsirouter_mcp"]
