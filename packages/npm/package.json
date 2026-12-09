@@ -1,0 +1,41 @@
+{
+  "name": "farsirouter-mcp",
+  "version": "1.0.0",
+  "description": "Live AI model prices, model search, cost estimates and docs for FarsiRouter. Stdio bridge to the hosted MCP server at farsirouter.ir/mcp.",
+  "mcpName": "ir.farsirouter/mcp",
+  "bin": {
+    "farsirouter-mcp": "bin/farsirouter-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "farsirouter",
+    "llm",
+    "llm-pricing",
+    "ai-gateway",
+    "openai-compatible",
+    "anthropic",
+    "persian",
+    "farsi"
+  ],
+  "homepage": "https://farsirouter.ir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farsirouter-ai/farsirouter-mcp.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/farsirouter-ai/farsirouter-mcp/issues"
+  },
+  "author": "FarsiRouter (https://farsirouter.ir)",
+  "license": "MIT"
+}
