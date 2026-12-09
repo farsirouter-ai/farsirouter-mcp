@@ -88,6 +88,23 @@ Settings, Connectors, add a custom connector, and enter the address above.
 
 Any other client that accepts a remote HTTP MCP server works with the same address.
 
+### Clients that only start local servers
+
+The [npm](https://www.npmjs.com/package/farsirouter-mcp) and [PyPI](https://pypi.org/project/farsirouter-mcp/) packages `farsirouter-mcp` run a small stdio bridge to the same hosted server.
+
+```json
+{
+  "mcpServers": {
+    "farsirouter": {
+      "command": "npx",
+      "args": ["-y", "farsirouter-mcp"]
+    }
+  }
+}
+```
+
+With Python, use `"command": "uvx"` and `"args": ["farsirouter-mcp"]`. For the wallet balance, set `FARSIROUTER_API_KEY` in the server's `env`.
+
 ## Wallet balance
 
 `get_balance` needs a FarsiRouter API key in the `Authorization` header of the server configuration. Create a separate key for it at [farsirouter.ir/keys](https://farsirouter.ir/keys).
@@ -136,6 +153,8 @@ Do not commit a file that holds the key. A key that is limited to certain models
 - Website: https://farsirouter.ir
 - Documentation (Persian): https://farsirouter.ir/docs/integrations/mcp
 - Skills and Claude Code plugin: https://github.com/farsirouter-ai/farsirouter-skills
+- npm: https://www.npmjs.com/package/farsirouter-mcp
+- PyPI: https://pypi.org/project/farsirouter-mcp/
 - CLI: https://github.com/FarsiRouter/farsirouter-cli
 
 ## License
