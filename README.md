@@ -61,6 +61,27 @@ Or install the [FarsiRouter plugin](https://github.com/farsirouter-ai/farsiroute
 }
 ```
 
+### Cline
+
+Add this to the Cline MCP settings file; [llms-install.md](llms-install.md) has the steps.
+
+```json
+{
+  "mcpServers": {
+    "farsirouter": {
+      "type": "streamableHttp",
+      "url": "https://farsirouter.ir/mcp"
+    }
+  }
+}
+```
+
+### Gemini CLI
+
+```bash
+gemini mcp add --transport http farsirouter https://farsirouter.ir/mcp
+```
+
 ### Claude (web and desktop)
 
 Settings, Connectors, add a custom connector, and enter the address above.
