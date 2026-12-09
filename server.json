@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ir.farsirouter/mcp",
+  "title": "FarsiRouter",
+  "description": "Live AI model prices, model search, cost estimates and docs for the FarsiRouter API gateway.",
+  "websiteUrl": "https://farsirouter.ir",
+  "repository": {
+    "url": "https://github.com/farsirouter-ai/farsirouter-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://farsirouter.ir/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. \"Bearer <FarsiRouter API key>\" (sk-fr-...), needed only for the get_balance tool.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
