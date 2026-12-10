@@ -1,5 +1,7 @@
 # FarsiRouter MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-farsirouter-ai-farsirouter-mcp-1ad3327c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-farsirouter-ai-farsirouter-mcp-1ad3327c)
+
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server for [FarsiRouter](https://farsirouter.ir), a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Toman.
 
 Connect it to an AI tool and the assistant can find the exact model id, read the live price in USD and Toman, work out what a workload costs, and pull setup guides from the FarsiRouter docs.
