@@ -142,7 +142,7 @@ Do not commit a file that holds the key. A key that is limited to certain models
 - 120 requests per minute from one address; more returns 429.
 - Prices are the ones on [farsirouter.ir/models](https://farsirouter.ir/models) and change when they change there. Every answer includes the USD to Toman rate it used.
 - Docs pages are written in Persian. Tool, endpoint and model names are English, so English search terms work.
-- The server answers `POST` only. Opening the address in a browser returns 405.
+- MCP clients use `POST`. Opening the address in a browser shows a page about the server, in Persian.
 
 ## Registry
 
